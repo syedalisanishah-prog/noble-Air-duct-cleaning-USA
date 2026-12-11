@@ -1,0 +1,6 @@
+{
+  "name": "Noble Air Duct Cleaning",
+  "description": "Precision residential and commercial air duct cleaning, HEPA filtration, and dryer vent restoration in Neon Lime Luxe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
